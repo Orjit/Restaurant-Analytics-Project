@@ -1,0 +1,30 @@
+=== ANALYSIS SUMMARY ===
+
+Top 3 Cuisines:
+cuisines
+North Indian    3960
+Chinese         2735
+Fast Food       1986
+Name: count, dtype: int64
+
+Cuisine Percentage:
+cuisines
+North Indian    41.461627
+Chinese         28.635745
+Fast Food       20.793634
+Name: count, dtype: float64
+
+Top City: New Delhi
+Best Rated City: Inner City
+
+Online Delivery %:
+has_online_delivery
+No     74.337766
+Yes    25.662234
+Name: proportion, dtype: float64
+
+Rating Comparison:
+has_online_delivery
+No     2.465296
+Yes    3.248837
+Name: aggregate_rating, dtype: float64
